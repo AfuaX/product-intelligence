@@ -1,0 +1,4 @@
+# Data provenance
+Synthetic: seeded 100,000 impression events, January–March 2026; simulated experiment assignments and saves. Not Pinterest data.
+MIND: https://msnews.github.io/ — anonymized Microsoft News recommendation impressions and clicks; review research terms before downloading. Training archive downloaded on demand; no redistribution. No save or experiment labels inferred. RetailRocket: https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset — download events.csv after accepting applicable terms. No impression denominator or randomized assignments. Retail visitor overlap is not an ordered funnel.
+Real datasets are parsed locally in pandas and cached; the PostgreSQL/dbt/Airflow pipeline currently processes synthetic data only. Local dashboard screenshots confirm both public datasets were loaded; download reproducibility has not been independently verified.

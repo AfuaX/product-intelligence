@@ -1,0 +1,4 @@
+FROM apache/airflow:2.10.5-python3.11
+COPY --chown=airflow:root . /opt/pinlens
+RUN pip install --no-cache-dir --constraint https://raw.githubusercontent.com/apache/airflow/constraints-2.10.5/constraints-3.11.txt apache-airflow==2.10.5 pandas numpy psycopg2-binary && python -m venv /opt/airflow/dbtvenv && /opt/airflow/dbtvenv/bin/pip install 'dbt-postgres>=1.8,<1.10'
+COPY --chown=airflow:root dags/ /opt/airflow/dags/

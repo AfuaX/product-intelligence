@@ -1,0 +1,8 @@
+name: pinlens
+version: '1.0'
+config-version: 2
+profile: pinlens
+model-paths: ['models']
+models:
+  pinlens:
+    +materialized: table

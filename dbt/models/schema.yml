@@ -1,0 +1,23 @@
+version: 2
+sources:
+  - name: raw
+    schema: public
+    tables:
+      - name: events
+models:
+  - name: stg_events
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: user_id
+        tests: [not_null]
+      - name: variant
+        tests:
+          - accepted_values:
+              values: ['A','B']
+      - name: latency_ms
+        tests: [not_null]
+  - name: user_experiment
+    columns:
+      - name: user_id
+        tests: [unique, not_null]

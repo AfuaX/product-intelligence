@@ -1,0 +1,12 @@
+pinlens:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: db
+      user: pinlens
+      password: pinlens
+      port: 5432
+      dbname: pinlens
+      schema: analytics
+      threads: 2
